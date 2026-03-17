@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#05060a" />
+    <title>NEXUS ARENA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Rajdhani:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <div class="bg">
+      <div class="bg-grid"></div>
+      <div class="bg-particles" aria-hidden="true"></div>
+      <div class="bg-vignette"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">NEXUS <em>ARENA</em></span>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#teams">Teams</a>
+          <a href="#players">Players</a>
+          <a href="#tournaments">Tournaments</a>
+          <a href="#games">Games</a>
+          <a href="#highlights">Highlights</a>
+        </nav>
+
+        <div class="topbar-cta">
+          <button class="btn btn-neon" type="button" data-enter-arena>Enter Arena</button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Hero">
+        <div class="wrap hero-inner">
+          <div class="hero-copy">
+            <p class="kicker">
+              <span class="kicker-dot" aria-hidden="true"></span>
+              <span>SEASON 07 • GLOBAL CIRCUIT</span>
+            </p>
+
+            <h1 class="headline" aria-label="ENTER THE GAMING UNIVERSE">
+              <span class="headline-text" data-text="ENTER THE GAMING UNIVERSE">
+                ENTER THE GAMING UNIVERSE
+              </span>
+            </h1>
+
+            <p class="subhead">
+              A futuristic esports hub for elite teams, top players, and live tournaments—built in
+              neon, speed, and swagger.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-ghost" href="#games">Explore Games</a>
+            </div>
+
+            <div class="hero-stats" role="list" aria-label="Quick stats">
+              <div class="stat" role="listitem">
+                <div class="stat-value">24</div>
+                <div class="stat-label">Teams</div>
+              </div>
+              <div class="stat" role="listitem">
+                <div class="stat-value">128</div>
+                <div class="stat-label">Players</div>
+              </div>
+              <div class="stat" role="listitem">
+                <div class="stat-value">03</div>
+                <div class="stat-label">Live Events</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-panel" aria-hidden="true">
+            <div class="holo-card">
+              <div class="holo-sheen"></div>
+              <div class="holo-lines"></div>
+              <div class="holo-content">
+                <div class="holo-title">LIVE SIGNAL</div>
+                <div class="holo-row">
+                  <span>ARENA</span>
+                  <span class="holo-chip">ONLINE</span>
+                </div>
+                <div class="holo-meter">
+                  <span style="--p: 88%"></span>
+                </div>
+                <div class="holo-row small">
+                  <span>LATENCY</span>
+                  <span>12ms</span>
+                </div>
+                <div class="holo-row small">
+                  <span>VIEWERS</span>
+                  <span>64.2K</span>
+                </div>
+              </div>
+            </div>
+            <div class="globe" data-globe aria-hidden="true">
+              <div class="globe-sphere">
+                <div class="globe-map"></div>
+                <div class="globe-lines"></div>
+                <div class="globe-atmo"></div>
+                <div class="globe-shine"></div>
+                <div class="globe-nodes" aria-hidden="true">
+                  <span class="node" style="--x: 20%; --y: 30%"></span>
+                  <span class="node" style="--x: 45%; --y: 25%"></span>
+                  <span class="node" style="--x: 70%; --y: 40%"></span>
+                  <span class="node" style="--x: 35%; --y: 55%"></span>
+                  <span class="node" style="--x: 60%; --y: 65%"></span>
+                  <span class="node" style="--x: 80%; --y: 50%"></span>
+                </div>
+              </div>
+              <div class="globe-shadow"></div>
+              <div class="globe-hud">
+                <div class="hud-title">NEXUS GLOBE</div>
+                <div class="hud-row">
+                  <span>Nodes</span>
+                  <strong id="live-nodes">214</strong>
+                </div>
+                <div class="hud-row">
+                  <span>Ping</span>
+                  <strong id="live-ping">12ms</strong>
+                </div>
+                <div class="hud-row">
+                  <span>Status</span>
+                  <strong class="status-online">ONLINE</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="teams" class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="title3d">TEAMS</h2>
+            <p class="section-desc">Premium futuristic cards with hover glow + interactive tilt.</p>
+          </div>
+
+          <div class="cards">
+            <article
+              class="team-card tilt"
+              data-tilt
+              data-team="neon-vipers"
+              aria-label="Team: Neon Vipers"
+              role="button"
+              tabindex="0"
+            >
+              <div class="card-glow"></div>
+              <div class="card-inner flip">
+                <div class="card-face front">
+                  <img
+                    class="team-thumb"
+                    alt="Esports team action shot"
+                    loading="lazy"
+                    data-src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=1400&q=70"
+                    src="./assets/fallback.svg"
+                  />
+
+                  <div class="team-top">
+                    <div class="team-logo" aria-hidden="true">
+                      <span class="logo-sigil sigil-viper"></span>
+                    </div>
+                    <div class="team-meta">
+                      <h3>Neon Vipers</h3>
+                      <p>Controller • Aggro</p>
+                    </div>
+                  </div>
+
+                  <div class="team-stats">
+                    <div class="pill">
+                      <span class="pill-k">Wins</span>
+                      <span class="pill-v">28</span>
+                    </div>
+                    <div class="pill">
+                      <span class="pill-k">Losses</span>
+                      <span class="pill-v">7</span>
+                    </div>
+                    <div class="pill">
+                      <span class="pill-k">Rank</span>
+                      <span class="pill-v">#02</span>
+                    </div>
+                  </div>
+
+                  <div class="team-clickhint" aria-hidden="true">
+                    Click to flip 180° • view team intel
+                  </div>
+                </div>
+
+                <div class="card-face back">
+                  <div class="back-title">NEON VIPERS • INTEL</div>
+                  <div class="team-more show">
+                    <div class="more-row">
+                      <span>Roster</span>
+                      <strong>Nyx • Kairo • Riven • Echo • Vex</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Map Win %</span>
+                      <strong>71%</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Entry Success</span>
+                      <strong>62%</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Signature</span>
+                      <strong>Neon Rush</strong>
+                    </div>
+                  </div>
+                  <div class="back-actions">
+                    <button class="btn btn-ghost btn-small" type="button" data-toast="Team followed">
+                      Follow
+                    </button>
+                    <button class="btn btn-neon btn-small" type="button" data-toast="Match queue joined">
+                      Join Match
+                    </button>
+                  </div>
+                  <div class="team-clickhint" aria-hidden="true">Click again to return</div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="team-card tilt"
+              data-tilt
+              data-team="quantum-wolves"
+              aria-label="Team: Quantum Wolves"
+              role="button"
+              tabindex="0"
+            >
+              <div class="card-glow"></div>
+              <div class="card-inner flip">
+                <div class="card-face front">
+                  <img
+                    class="team-thumb"
+                    alt="Esports team on stage"
+                    loading="lazy"
+                    data-src="https://images.unsplash.com/photo-1520975682031-a1b38cc49b75?auto=format&fit=crop&w=1400&q=70"
+                    src="./assets/fallback.svg"
+                  />
+                <div class="team-top">
+                  <div class="team-logo" aria-hidden="true">
+                    <span class="logo-sigil sigil-wolf"></span>
+                  </div>
+                  <div class="team-meta">
+                    <h3>Quantum Wolves</h3>
+                    <p>Duelist • Precision</p>
+                  </div>
+                </div>
+
+                <div class="team-stats">
+                  <div class="pill">
+                    <span class="pill-k">Wins</span>
+                    <span class="pill-v">31</span>
+                  </div>
+                  <div class="pill">
+                    <span class="pill-k">Losses</span>
+                    <span class="pill-v">5</span>
+                  </div>
+                  <div class="pill">
+                    <span class="pill-k">Rank</span>
+                    <span class="pill-v">#01</span>
+                  </div>
+                </div>
+                <div class="team-clickhint" aria-hidden="true">
+                  Click to flip 180° • view team intel
+                </div>
+                </div>
+
+                <div class="card-face back">
+                  <div class="back-title">QUANTUM WOLVES • INTEL</div>
+                  <div class="team-more show">
+                    <div class="more-row">
+                      <span>Roster</span>
+                      <strong>Kairo • Vex • Nyx • Sable • Echo</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Clutch Rate</span>
+                      <strong>44%</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Eco Wins</span>
+                      <strong>29%</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Signature</span>
+                      <strong>Phase Howl</strong>
+                    </div>
+                  </div>
+                  <div class="back-actions">
+                    <button class="btn btn-ghost btn-small" type="button" data-toast="Team followed">
+                      Follow
+                    </button>
+                    <button class="btn btn-neon btn-small" type="button" data-toast="Match queue joined">
+                      Join Match
+                    </button>
+                  </div>
+                  <div class="team-clickhint" aria-hidden="true">Click again to return</div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="team-card tilt"
+              data-tilt
+              data-team="aurora-titans"
+              aria-label="Team: Aurora Titans"
+              role="button"
+              tabindex="0"
+            >
+              <div class="card-glow"></div>
+              <div class="card-inner flip">
+                <div class="card-face front">
+                  <img
+                    class="team-thumb"
+                    alt="Esports player in arena"
+                    loading="lazy"
+                    data-src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1400&q=70"
+                    src="./assets/fallback.svg"
+                  />
+                <div class="team-top">
+                  <div class="team-logo" aria-hidden="true">
+                    <span class="logo-sigil sigil-titan"></span>
+                  </div>
+                  <div class="team-meta">
+                    <h3>Aurora Titans</h3>
+                    <p>Sentinel • Fortress</p>
+                  </div>
+                </div>
+
+                <div class="team-stats">
+                  <div class="pill">
+                    <span class="pill-k">Wins</span>
+                    <span class="pill-v">22</span>
+                  </div>
+                  <div class="pill">
+                    <span class="pill-k">Losses</span>
+                    <span class="pill-v">11</span>
+                  </div>
+                  <div class="pill">
+                    <span class="pill-k">Rank</span>
+                    <span class="pill-v">#06</span>
+                  </div>
+                </div>
+                <div class="team-clickhint" aria-hidden="true">
+                  Click to flip 180° • view team intel
+                </div>
+                </div>
+
+                <div class="card-face back">
+                  <div class="back-title">AURORA TITANS • INTEL</div>
+                  <div class="team-more show">
+                    <div class="more-row">
+                      <span>Roster</span>
+                      <strong>Sable • Echo • Kairo • Riven • Nyx</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Hold Success</span>
+                      <strong>68%</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>First Death %</span>
+                      <strong>9%</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Signature</span>
+                      <strong>Prism Wall</strong>
+                    </div>
+                  </div>
+                  <div class="back-actions">
+                    <button class="btn btn-ghost btn-small" type="button" data-toast="Team followed">
+                      Follow
+                    </button>
+                    <button class="btn btn-neon btn-small" type="button" data-toast="Match queue joined">
+                      Join Match
+                    </button>
+                  </div>
+                  <div class="team-clickhint" aria-hidden="true">Click again to return</div>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="team-card tilt"
+              data-tilt
+              data-team="void-circuit"
+              aria-label="Team: Void Circuit"
+              role="button"
+              tabindex="0"
+            >
+              <div class="card-glow"></div>
+              <div class="card-inner flip">
+                <div class="card-face front">
+                  <img
+                    class="team-thumb"
+                    alt="Esports stage lights"
+                    loading="lazy"
+                    data-src="https://images.unsplash.com/photo-1543685702-1ff6f6b1d6e0?auto=format&fit=crop&w=1400&q=70"
+                    src="./assets/fallback.svg"
+                  />
+                <div class="team-top">
+                  <div class="team-logo" aria-hidden="true">
+                    <span class="logo-sigil sigil-void"></span>
+                  </div>
+                  <div class="team-meta">
+                    <h3>Void Circuit</h3>
+                    <p>Flex • Momentum</p>
+                  </div>
+                </div>
+
+                <div class="team-stats">
+                  <div class="pill">
+                    <span class="pill-k">Wins</span>
+                    <span class="pill-v">19</span>
+                  </div>
+                  <div class="pill">
+                    <span class="pill-k">Losses</span>
+                    <span class="pill-v">13</span>
+                  </div>
+                  <div class="pill">
+                    <span class="pill-k">Rank</span>
+                    <span class="pill-v">#09</span>
+                  </div>
+                </div>
+                <div class="team-clickhint" aria-hidden="true">
+                  Click to flip 180° • view team intel
+                </div>
+                </div>
+
+                <div class="card-face back">
+                  <div class="back-title">VOID CIRCUIT • INTEL</div>
+                  <div class="team-more show">
+                    <div class="more-row">
+                      <span>Roster</span>
+                      <strong>Riven • Nyx • Vex • Echo • Kairo</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Avg. Round Time</span>
+                      <strong>0:47</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Entry Trades</span>
+                      <strong>58%</strong>
+                    </div>
+                    <div class="more-row">
+                      <span>Signature</span>
+                      <strong>Dark Link</strong>
+                    </div>
+                  </div>
+                  <div class="back-actions">
+                    <button class="btn btn-ghost btn-small" type="button" data-toast="Team followed">
+                      Follow
+                    </button>
+                    <button class="btn btn-neon btn-small" type="button" data-toast="Match queue joined">
+                      Join Match
+                    </button>
+                  </div>
+                  <div class="team-clickhint" aria-hidden="true">Click again to return</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="players" class="section section-alt">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="title3d">PLAYERS</h2>
+            <p class="section-desc">A circular “Top Players” layout with glow + zoom.</p>
+          </div>
+
+          <div class="player-orbit" aria-label="Top Players">
+            <div class="orbit-core">
+              <div class="orbit-core-ring"></div>
+              <div class="orbit-core-title">
+                <div class="core-kicker">NEXUS RANK</div>
+                <div class="core-title">Top Players</div>
+                <div class="core-sub">Elite operators across the circuit</div>
+              </div>
+            </div>
+
+            <div class="orbit">
+              <button
+                class="player-chip"
+                style="--a: 10deg"
+                aria-label="Player: Kairo"
+                data-player='{"name":"Kairo","role":"IGL","kd":"1.28","clutch":"31%","team":"Quantum Wolves"}'
+              >
+                <span class="chip-avatar av-1"></span>
+                <span class="chip-name">Kairo</span>
+                <span class="chip-role">IGL</span>
+              </button>
+              <button
+                class="player-chip"
+                style="--a: 70deg"
+                aria-label="Player: Nyx"
+                data-player='{"name":"Nyx","role":"Duelist","kd":"1.42","clutch":"38%","team":"Neon Vipers"}'
+              >
+                <span class="chip-avatar av-2"></span>
+                <span class="chip-name">Nyx</span>
+                <span class="chip-role">Duelist</span>
+              </button>
+              <button
+                class="player-chip"
+                style="--a: 130deg"
+                aria-label="Player: Riven"
+                data-player='{"name":"Riven","role":"Entry","kd":"1.36","clutch":"27%","team":"Void Circuit"}'
+              >
+                <span class="chip-avatar av-3"></span>
+                <span class="chip-name">Riven</span>
+                <span class="chip-role">Entry</span>
+              </button>
+              <button
+                class="player-chip"
+                style="--a: 190deg"
+                aria-label="Player: Sable"
+                data-player='{"name":"Sable","role":"Sentinel","kd":"1.17","clutch":"41%","team":"Aurora Titans"}'
+              >
+                <span class="chip-avatar av-4"></span>
+                <span class="chip-name">Sable</span>
+                <span class="chip-role">Sentinel</span>
+              </button>
+              <button
+                class="player-chip"
+                style="--a: 250deg"
+                aria-label="Player: Echo"
+                data-player='{"name":"Echo","role":"Support","kd":"1.09","clutch":"33%","team":"Aurora Titans"}'
+              >
+                <span class="chip-avatar av-5"></span>
+                <span class="chip-name">Echo</span>
+                <span class="chip-role">Support</span>
+              </button>
+              <button
+                class="player-chip"
+                style="--a: 310deg"
+                aria-label="Player: Vex"
+                data-player='{"name":"Vex","role":"Sniper","kd":"1.31","clutch":"29%","team":"Quantum Wolves"}'
+              >
+                <span class="chip-avatar av-6"></span>
+                <span class="chip-name">Vex</span>
+                <span class="chip-role">Sniper</span>
+              </button>
+            </div>
+
+            <div class="player-strip" aria-label="Player stats" data-player-strip>
+              <div class="strip-item">
+                <div class="strip-k">Featured</div>
+                <div class="strip-v" data-p-name>Nyx</div>
+              </div>
+              <div class="strip-item">
+                <div class="strip-k">Role</div>
+                <div class="strip-v" data-p-role>Duelist</div>
+              </div>
+              <div class="strip-item">
+                <div class="strip-k">K/D</div>
+                <div class="strip-v" data-p-kd>1.42</div>
+              </div>
+              <div class="strip-item">
+                <div class="strip-k">Clutch</div>
+                <div class="strip-v" data-p-clutch>38%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tournaments" class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="title3d">TOURNAMENTS</h2>
+            <p class="section-desc">Neon timeline: past → live → upcoming.</p>
+          </div>
+
+          <div class="timeline" aria-label="Esports timeline">
+            <div class="timeline-line" aria-hidden="true">
+              <span class="timeline-progress"></span>
+              <span class="timeline-pulse"></span>
+            </div>
+
+            <article class="event event-past">
+              <div class="event-dot" aria-hidden="true"></div>
+              <div class="event-card">
+                <div class="event-title">Nexus Open — Split 1</div>
+                <div class="event-meta">Completed • Tokyo • 32 teams</div>
+                <div class="event-score">
+                  <span class="team-tag">Quantum Wolves</span>
+                  <span class="score">3–1</span>
+                  <span class="team-tag dim">Neon Vipers</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event event-live">
+              <div class="event-dot" aria-hidden="true"></div>
+              <div class="event-card">
+                <div class="live-badge">LIVE</div>
+                <div class="event-title">Arena Night Finals</div>
+                <div class="event-meta">Ongoing • Berlin • BO5</div>
+                <div class="event-score">
+                  <span class="team-tag">Aurora Titans</span>
+                  <span class="score">2–2</span>
+                  <span class="team-tag">Void Circuit</span>
+                </div>
+                <div class="event-bar" aria-hidden="true">
+                  <span></span>
+                </div>
+              </div>
+            </article>
+
+            <article class="event event-upcoming">
+              <div class="event-dot" aria-hidden="true"></div>
+              <div class="event-card">
+                <div class="event-title">Neon Invitational</div>
+                <div class="event-meta">Upcoming • Seoul • 16 teams</div>
+                <div class="event-score">
+                  <span class="team-tag dim">Seeds locked</span>
+                  <span class="score">—</span>
+                  <span class="team-tag">Starts Fri</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="games" class="section section-alt">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="title3d">GAME SHOWCASE</h2>
+            <p class="section-desc">Auto-rotating carousel with arrows and smooth transitions.</p>
+          </div>
+
+          <div class="carousel" data-carousel aria-label="Game showcase carousel">
+            <div class="carousel-stage">
+              <div class="carousel-viewport">
+                <div class="carousel-track" data-track>
+                  <button class="slide-img tilt" data-tilt type="button" aria-label="Valorant" data-game-id="valorant">
+                    <img
+                      class="game-img"
+                      alt="Valorant esports action"
+                      loading="lazy"
+                      data-src="https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/valo2.png"
+                      src="./assets/fallback.svg"
+                    />
+                  </button>
+                  <button class="slide-img tilt" data-tilt type="button" aria-label="CS2" data-game-id="cs2">
+                    <img
+                      class="game-img"
+                      alt="CS2 esports arena lights"
+                      loading="lazy"
+                      data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHXtbn14aisvzyOuZAPNgeu2HU2IdGQaerV6fzJZ0UPQalKMZrt_QMudJDe_3GDQyj_CV0&s=10"
+                      src="./assets/fallback.svg"
+                    />
+                  </button>
+                  <button class="slide-img tilt" data-tilt type="button" aria-label="Fortnite" data-game-id="fortnite">
+                    <img
+                      class="game-img"
+                      alt="Fortnite esports gameplay atmosphere"
+                      loading="lazy"
+                      data-src="https://assets-prd.ignimgs.com/2025/04/02/nintendoswitch2-fortnite-keyart-square-1743635675429.jpg?crop=1%3A1%2Csmart&format=jpg&auto=webp&quality=80"
+                      src="./assets/fallback.svg"
+                    />
+                  </button>
+                  <button class="slide-img tilt" data-tilt type="button" aria-label="PUBG" data-game-id="pubg">
+                    <img
+                      class="game-img"
+                      alt="PUBG esports action"
+                      loading="lazy"
+                      data-src="https://static0.xdaimages.com/wordpress/wp-content/uploads/2018/06/pubg.jpg?w=1200&h=675&fit=crop"
+                      src="./assets/fallback.svg"
+                    />
+                  </button>
+                  <button class="slide-img tilt" data-tilt type="button" aria-label="Apex Legends" data-game-id="apex">
+                    <img
+                      class="game-img"
+                      alt="Apex Legends esports action"
+                      loading="lazy"
+                      data-src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ64JK8Zo-p8_hIxMEN58MEfgeczfwDs1pdgA&s"
+                      src="./assets/fallback.svg"
+                    />
+                  </button>
+                </div>
+              </div>
+
+              <aside class="carousel-info" aria-label="Selected game details">
+                <div class="slide-info">
+                  <div class="slide-title" data-game-title>Valorant</div>
+                  <div class="slide-sub" data-game-sub>Tactical abilities • precision duels</div>
+                  <div class="slide-meta">
+                    <div class="meta-item">
+                      <div class="strip-k">Mode</div>
+                      <div class="strip-v" data-game-mode>Neon Ranked</div>
+                    </div>
+                    <div class="meta-item">
+                      <div class="strip-k">Focus</div>
+                      <div class="strip-v" data-game-focus>Utility + trades</div>
+                    </div>
+                  </div>
+                  <div class="slide-cta">
+                    <button class="btn btn-ghost btn-small" type="button" data-game="Valorant">
+                      View Details
+                    </button>
+                    <button class="btn btn-neon btn-small" type="button" data-toast="Broadcast reminder set">
+                      Set Reminder
+                    </button>
+                  </div>
+                </div>
+              </aside>
+            </div>
+
+            <button class="carousel-btn prev" type="button" data-prev aria-label="Previous game">
+              <span aria-hidden="true">‹</span>
+            </button>
+            <button class="carousel-btn next" type="button" data-next aria-label="Next game">
+              <span aria-hidden="true">›</span>
+            </button>
+
+            <div class="carousel-dots" data-dots aria-label="Carousel indicators"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="highlights" class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <h2 class="title3d">HIGHLIGHTS</h2>
+            <p class="section-desc">A 3D cube that rotates continuously and pauses on hover.</p>
+          </div>
+
+          <div class="highlights">
+            <div class="cube-scene" aria-label="3D highlights cube">
+              <div class="cube" aria-hidden="true">
+                <div
+                  class="face f1"
+                  style="background-image:url('https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=1400&q=70')"
+                  data-cube-face="CLUTCH PLAY"
+                >
+                  <div class="face-title">CLUTCH PLAY</div>
+                  <div class="face-sub">1v3 • last 12 seconds</div>
+                </div>
+                <div
+                  class="face f2"
+                  style="background-image:url('https://images.unsplash.com/photo-1543685702-1ff6f6b1d6e0?auto=format&fit=crop&w=1400&q=70')"
+                  data-cube-face="FINAL ROUND"
+                >
+                  <div class="face-title">FINAL ROUND</div>
+                  <div class="face-sub">arena pressure • BO5</div>
+                </div>
+                <div
+                  class="face f3"
+                  style="background-image:url('https://images.unsplash.com/photo-1546443046-ed1ce6ffd1d9?auto=format&fit=crop&w=1400&q=70')"
+                  data-cube-face="ACE SEQUENCE"
+                >
+                  <div class="face-title">ACE SEQUENCE</div>
+                  <div class="face-sub">5 eliminations • clean</div>
+                </div>
+                <div
+                  class="face f4"
+                  style="background-image:url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1400&q=70')"
+                  data-cube-face="MAP CONTROL"
+                >
+                  <div class="face-title">MAP CONTROL</div>
+                  <div class="face-sub">info play • rotations</div>
+                </div>
+                <div
+                  class="face f5"
+                  style="background-image:url('https://images.unsplash.com/photo-1521412644187-c49fa049e84d?auto=format&fit=crop&w=1400&q=70')"
+                  data-cube-face="ENTRY BURST"
+                >
+                  <div class="face-title">ENTRY BURST</div>
+                  <div class="face-sub">first blood • execute</div>
+                </div>
+                <div
+                  class="face f6"
+                  style="background-image:url('https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=1400&q=70')"
+                  data-cube-face="ARENA ROAR"
+                >
+                  <div class="face-title">ARENA ROAR</div>
+                  <div class="face-sub">crowd peak • finals</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="highlights-side">
+              <div class="highlight-panel">
+                <div class="panel-title">Media Cube</div>
+                <p class="panel-copy">
+                  Hover to pause rotation. Each face is a “clip thumbnail” style card—neon overlays,
+                  depth shadows, and cyber gradients.
+                </p>
+                <div class="panel-badges">
+                  <span class="badge">4K</span>
+                  <span class="badge">60FPS</span>
+                  <span class="badge">LIVE CUTS</span>
+                </div>
+              </div>
+
+              <div class="microgrid" aria-label="Highlight tiles">
+                <button
+                  class="microtile t1 tilt"
+                  data-tilt
+                  type="button"
+                  style="--img:url('./assets/highlights/tile1.svg')"
+                  aria-label="Open highlight: Neon clutch"
+                  data-highlight="Neon clutch — 1v3 with 0.9s defuse"
+                ></button>
+                <button
+                  class="microtile t2 tilt"
+                  data-tilt
+                  type="button"
+                  style="--img:url('./assets/highlights/tile2.svg')"
+                  aria-label="Open highlight: Crowd roar"
+                  data-highlight="Crowd roar — grand finals arena view"
+                ></button>
+                <button
+                  class="microtile t3 tilt"
+                  data-tilt
+                  type="button"
+                  style="--img:url('./assets/highlights/tile3.svg')"
+                  aria-label="Open highlight: AWP flick"
+                  data-highlight="AWP flick — instant headshot highlight"
+                ></button>
+                <button
+                  class="microtile t4 tilt"
+                  data-tilt
+                  type="button"
+                  style="--img:url('./assets/highlights/tile4.svg')"
+                  aria-label="Open highlight: Final push"
+                  data-highlight="Final push — last zone rotation & wipe"
+                ></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div class="footer-left">
+          <div class="brand brand-footer">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-name">NEXUS <em>ARENA</em></span>
+          </div>
+          <p class="footer-copy">
+            Crafted with pure HTML/CSS + minimal JavaScript tilt & carousel. Backend: Java (Spring
+            Boot).
+          </p>
+        </div>
+
+        <div class="footer-links" aria-label="Social links">
+          <button class="linkbtn" type="button" data-social="X">X</button>
+          <button class="linkbtn" type="button" data-social="YouTube">YouTube</button>
+          <button class="linkbtn" type="button" data-social="Twitch">Twitch</button>
+          <button class="linkbtn" type="button" data-social="Discord">Discord</button>
+        </div>
+
+        <div class="footer-right">
+          <div class="credits">
+            <span>© <span data-year></span> NEXUS ARENA</span>
+            <span class="sep" aria-hidden="true">•</span>
+            <a href="/api/status">API Status</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+
+    <!-- Overlays -->
+    <dialog class="dialog" data-dialog="info">
+      <form method="dialog" class="dialog-inner">
+        <div class="dialog-top">
+          <div class="dialog-title" data-info-title>INFO</div>
+          <button class="iconbtn" value="cancel" aria-label="Close">×</button>
+        </div>
+        <div class="info-body" data-info-body></div>
+      </form>
+    </dialog>
+
+    <div class="toast-wrap" aria-live="polite" aria-atomic="true" data-toasts></div>
+  </body>
+</html>
+

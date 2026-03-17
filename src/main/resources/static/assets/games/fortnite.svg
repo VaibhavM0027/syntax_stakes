@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05060a"/>
+      <stop offset="0.55" stop-color="#0a0c14"/>
+      <stop offset="1" stop-color="#070816"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#27d7ff" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#b14cff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff2bd6" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+
+  <!-- Neon skyline blocks (build vibe) -->
+  <g opacity="0.7" filter="url(#glow)">
+    <path d="M160 680 V460 H280 V680 Z" fill="url(#neon)" opacity="0.18"/>
+    <path d="M310 680 V420 H450 V680 Z" fill="url(#neon)" opacity="0.16"/>
+    <path d="M480 680 V500 H610 V680 Z" fill="url(#neon)" opacity="0.14"/>
+    <path d="M640 680 V380 H790 V680 Z" fill="url(#neon)" opacity="0.16"/>
+    <path d="M820 680 V450 H980 V680 Z" fill="url(#neon)" opacity="0.14"/>
+    <path d="M1010 680 V410 H1180 V680 Z" fill="url(#neon)" opacity="0.16"/>
+  </g>
+
+  <g opacity="0.25" stroke="url(#neon)" stroke-width="2">
+    <path d="M120 240 H1480"/>
+    <path d="M120 320 H1480"/>
+    <path d="M120 400 H1480"/>
+    <path d="M120 480 H1480"/>
+  </g>
+
+  <!-- Glider arc -->
+  <g filter="url(#glow)">
+    <path d="M1040 230 C 1180 190, 1350 250, 1460 360" stroke="url(#neon)" stroke-width="10" fill="none" opacity="0.22"/>
+    <path d="M1020 270 C 1180 220, 1360 290, 1480 420" stroke="url(#neon)" stroke-width="10" fill="none" opacity="0.18"/>
+  </g>
+
+  <g>
+    <text x="90" y="140" font-family="Orbitron, system-ui, sans-serif" font-size="64" fill="#e7ecff" letter-spacing="8" opacity="0.92">FORTNITE</text>
+    <text x="92" y="180" font-family="Rajdhani, system-ui, sans-serif" font-size="26" fill="#a6b0d6" letter-spacing="6" opacity="0.85">BATTLE ROYALE " BUILDS " ENDGAMES</text>
+  </g>
+
+  <g filter="url(#glow)">
+    <rect x="90" y="720" width="560" height="120" rx="26" fill="#070816" opacity="0.72" stroke="#27d7ff" stroke-opacity="0.22"/>
+    <text x="130" y="770" font-family="Orbitron, system-ui, sans-serif" font-size="26" fill="#e7ecff" letter-spacing="5">FOCUS</text>
+    <text x="130" y="812" font-family="Rajdhani, system-ui, sans-serif" font-size="22" fill="#ff2bd6" letter-spacing="3" opacity="0.95">ROTATE " BUILD " RESET</text>
+  </g>
+</svg>
+

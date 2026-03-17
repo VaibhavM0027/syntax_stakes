@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05060a"/>
+      <stop offset="1" stop-color="#070816"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#27d7ff" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#b14cff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ff2bd6" stop-opacity="0.85"/>
+    </linearGradient>
+    <filter id="g" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#bg)"/>
+  <g filter="url(#g)" opacity="0.7">
+    <path d="M180 820 C 300 640, 420 700, 560 520 S 820 320, 1020 420" stroke="url(#neon)" stroke-width="18" fill="none" opacity="0.18"/>
+    <path d="M220 880 C 360 700, 480 770, 640 560 S 880 360, 1060 500" stroke="url(#neon)" stroke-width="10" fill="none" opacity="0.14"/>
+    <circle cx="1020" cy="420" r="18" fill="#27d7ff" opacity="0.85"/>
+    <circle cx="560" cy="520" r="18" fill="#b14cff" opacity="0.8"/>
+    <circle cx="420" cy="700" r="18" fill="#ff2bd6" opacity="0.75"/>
+  </g>
+  <g opacity="0.22" stroke="url(#neon)" stroke-width="2">
+    <path d="M120 260 H1080"/>
+    <path d="M120 340 H1080"/>
+    <path d="M120 420 H1080"/>
+    <path d="M120 500 H1080"/>
+    <path d="M120 580 H1080"/>
+  </g>
+</svg>
+
